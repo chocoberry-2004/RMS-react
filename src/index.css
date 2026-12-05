@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+h1 { 
+    font-family: "Playfair Display", serif;
+    color: #07143b;
+}
+
+:root {
+  --color-one: #fdfdf9;
+  --color-two: #fefcf8;
+  --color-three: #ffffff;
+  --color-four: #fadfcb;
+  --color-five: #faf9f9;
+  --color-six: #ea6a12;
+  --font-color:#07143b;
+  
+}
+
+.banner {
+  background: linear-gradient( 90deg , #fcfaf8, #fcfaf8, transparent, transparent);
+  opacity: 0.8;
+}
+
+/* Slow rotation animation */
+@keyframes slow-rotate-360 {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply slow rotation on hover */
+/* .menu:hover img {
+  animation: slow-rotate-360 5s ease-in-out ;
+} */
+
+.animate-rotate {
+  animation: slow-rotate-360 5s ease-in-out ;
+  /* box-shadow: none; */
+}
+
+/* Optional: Even slower fade-in effects */
+.menu:hover .menu-box,.menu:focus .menu-box,.menu:active .menu-box {
+  animation: gentle-pulse 10s ease-in-out;
+}
+
+.hover-rotate-270:hover, .hover-rotate-270:focus, .hover-rotate-270:active {
+  transform: rotate(270deg);
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+
+/* Add to your CSS file or tailwind.config.js */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.95;
+  }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes logoFade {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes textSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes formFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.animate-modal-slide-up {
+  animation: modalSlideUp 0.5s ease-out 0.5s forwards;
+}
+
+.animate-logo-fade {
+  animation: logoFade 0.4s ease-out forwards;
+}
+
+.animate-text-slide-down {
+  animation: textSlideDown 0.4s ease-out forwards;
+}
+
+.animate-form-fade {
+  animation: formFade 0.4s ease-out forwards;
+}
+
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Smooth scrolling */
+.scrollbar-hide {
+  scroll-behavior: smooth;
+}
+
+.body-background {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}

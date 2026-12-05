@@ -1,0 +1,73 @@
+export const mockCategories = [
+  { id: 1, name: 'Main Dishes' },
+  { id: 2, name: 'Appetizers' },
+  { id: 3, name: 'Desserts' },
+  { id: 4, name: 'Drinks' },
+];
+
+export const mockMenuItems = [
+  {
+    id: 1,
+    name: 'Garlic Mushroom Pasta',
+    price: 8500,
+    category_id: 1,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 2,
+    name: 'Classic Spaghetti Bolognese',
+    price: 9500,
+    category_id: 1,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 3,
+    name: 'Grilled Chicken Rice Bowl',
+    price: 9000,
+    category_id: 1,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 4,
+    name: 'Crispy Spring Rolls',
+    price: 4500,
+    category_id: 2,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 5,
+    name: 'Roasted Vegetable Salad',
+    price: 5500,
+    category_id: 2,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 6,
+    name: 'Caramel Pudding',
+    price: 4000,
+    category_id: 3,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 7,
+    name: 'Chocolate Lava Cake',
+    price: 6000,
+    category_id: 3,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+  {
+    id: 8,
+    name: 'Iced Lemon Tea',
+    price: 3000,
+    category_id: 4,
+    image: null,
+    currency: { code: 'MMK', symbol: 'Ks' },
+  },
+];
